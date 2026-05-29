@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1779723510 source:d:\student project\student_management_system\main.cpp
+	<iostream>
+	<mysql.h>
+
